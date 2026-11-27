@@ -1,0 +1,110 @@
+.i-phone-17-6,
+.i-phone-17-6 * {
+  box-sizing: border-box;
+}
+.i-phone-17-6 {
+  background: #262121;
+  height: 874px;
+  position: relative;
+  overflow: hidden;
+}
+.image {
+  width: 459px;
+  height: 999.18px;
+  position: absolute;
+  left: -28px;
+  top: -111px;
+  filter: blur(9.2px);
+  object-fit: cover;
+  aspect-ratio: 459/999.18;
+}
+.group-60 {
+  height: auto;
+  position: absolute;
+  left: 50%;
+  translate: -50%;
+  top: 183px;
+  overflow: visible;
+}
+.group-68 {
+  position: absolute;
+  inset: 0;
+}
+.ellipse-51 {
+  background: #ffffff;
+  border-radius: 50%;
+  width: 65.11px;
+  height: 65.11px;
+  position: absolute;
+  left: 169px;
+  top: 775px;
+}
+.ellipse-53 {
+  background: #ffffff;
+  border-radius: 50%;
+  border-style: solid;
+  border-color: #000000;
+  border-width: 1px;
+  width: 55.13px;
+  height: 55.13px;
+  position: absolute;
+  left: calc(50% - 26.53px);
+  top: 779.99px;
+}
+.scan {
+  height: auto;
+  position: absolute;
+  left: 50px;
+  top: 183px;
+  overflow: visible;
+}
+.pastikan-objek-berada-di-area-scan {
+  color: #000000;
+  text-align: left;
+  font-family: "Poppins-SemiBold", sans-serif;
+  font-size: 11px;
+  font-weight: 600;
+  position: absolute;
+  left: 50%;
+  translate: -50%;
+  top: 504px;
+  width: 200px;
+  height: 20px;
+}
+.icon {
+  width: 2.76%;
+  height: 2.06%;
+  position: absolute;
+  right: 90.77%;
+  left: 6.47%;
+  bottom: 89.13%;
+  top: 8.81%;
+  overflow: visible;
+}
+.rectangle-1177 {
+  background: #ffffff;
+  border-radius: 10px;
+  width: 316px;
+  height: 191px;
+  position: absolute;
+  left: 43px;
+  top: 549px;
+}
+.iconly-sharp-outline-image-3 {
+  width: 10.45%;
+  height: 4.81%;
+  position: absolute;
+  right: 76.62%;
+  left: 12.94%;
+  bottom: 5.15%;
+  top: 90.05%;
+  overflow: visible;
+}
+.rectangle-1178 {
+  background: #ffffff;
+  width: 61px;
+  height: 61px;
+  position: absolute;
+  left: 283px;
+  top: 776px;
+}
